@@ -12,3 +12,4 @@ Welcome to the JspInUniv wiki!
 ## [2019.12.05]::20191205 in univ
 * dao객체 refactoring in ProductController class.<br>
 * exception-print.jsp로 에러처리 페이지 생성<br>
+* (과제) index.jsp 하단에 제품을 누루면 제품 상세보기(Product-detail 디자인), 카트 추가 기능 구현해오기
