@@ -1,7 +1,7 @@
 Welcome to the JspInUniv wiki!
 
 ## [2019.12.05]::First commit
-* admin계정일 때 제품 추가 삭제 수정 기능<br>
+* admin계정일 때 제품 추가 삭제 기능<br>
 * DB연동<br>
 * 계정 추가 탈퇴 수정 기능<br>
 * 계정 정보 수정 시 암호를 물어보고 수정 페이지로 넘어가는 기능<br>
