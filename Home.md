@@ -1,1 +1,7 @@
-Welcome to the JspInUniv wiki!
+학교에서 진행하는 JSP 프로젝트입니다.
+
+Working tree 양식은 아래와 같습니다.
+
+## [날짜]::커밋이름
+* 작업내용1
+* 작업내용2
