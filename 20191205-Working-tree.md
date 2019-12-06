@@ -1,4 +1,3 @@
-Welcome to the JspInUniv wiki!
 
 ## [2019.12.05]::First commit
 * admin계정일 때 제품 추가 삭제 기능<br>
